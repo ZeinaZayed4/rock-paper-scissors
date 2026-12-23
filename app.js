@@ -13,7 +13,7 @@ function playRound(humanChoice, computerChoice) {
     if (humanChoice === computerChoice) {
         return {
             winner: "tie",
-            message: "It's a tie!",
+            message: "Round Result: It's a tie!",
         };
     }
 
@@ -25,8 +25,8 @@ function playRound(humanChoice, computerChoice) {
     return {
         winner: humanWins ? "human" : "computer",
         message: humanWins
-            ? `${capitalize(humanChoice)} beats ${capitalize(computerChoice)}.`
-            : `${capitalize(computerChoice)} beats ${capitalize(humanChoice)}.`,
+            ? `Round Result: ${capitalize(humanChoice)} beats ${capitalize(computerChoice)}.`
+            : `Round Result: ${capitalize(computerChoice)} beats ${capitalize(humanChoice)}.`,
     };
 }
 
